@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # IntraSocial — LAN-Based Internal Social Media Platform
 
 IntraSocial is a self-hosted, LAN-accessible internal social network and end-to-end encrypted messaging platform built with Python, FastAPI, and Streamlit.
@@ -33,3 +34,6 @@ IntraSocial is a self-hosted, LAN-accessible internal social network and end-to-
 ```powershell
 python -m pytest tests/test_domain_and_e2ee.py -v
 ```
+=======
+# intra-social-media
+>>>>>>> 35acfbdc9da5263f1b22832df48d3ee0a9fbe418
